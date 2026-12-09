@@ -48,6 +48,7 @@ This project focuses on network security monitoring using Suricata IDS. It colle
 
 ## EVIDENCES
 
+
 ## 🎓 Internship Details
 
 **Organization:** CodeAlpha  
